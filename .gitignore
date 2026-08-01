@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Compiled assets
+**/build/
+**/dist/
+
+# Generated packages
+*.zip
+artifacts/
+release/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Editors
+.vscode/
+.idea/
+*.code-workspace
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# WordPress runtime
+uploads/
+cache/
+upgrade/
+backup*/
+
+# LocalWP
+conf/
+logs/
+app/sql/

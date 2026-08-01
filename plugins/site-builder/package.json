@@ -1,0 +1,19 @@
+{
+    "name": "@site-platform/site-builder",
+    "version": "0.1.0",
+    "private":"true",
+    "description": "Biblioteca de bloques y funcionalidades de la plataforma",
+    "scripts": {
+        "start": "wp-scripts start",
+        "build": "wp-scripts build",
+        "lint": "pnpm run lint:js && pnpm run lint:css",
+        "lint:js": "wp-scripts lint-js",
+        "lint:css": "wp-scripts lint-style",
+        "format": "wp-scripts format",
+        "clean": "node -e \"require('fs').rmSync('build', {recursive:true, force:true})\"",
+        "plugin-zip": "wp-scripts plugin-zip"
+    },
+    "devDependencies": {
+        "@wordpress/scripts": "latest"
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "name":"wordpress-site-platform",
+    "version": "0.1.0",
+    "private":"true",
+    "description": "Plataforma reutilizable de sitios WordPress basada en bloques personalizados.",
+    "packageManager": "pnpm@11.18.0",
+    "engines": {
+        "node": ">=20",
+        "pnpm": ">=10"
+    },
+    "scripts": {
+        "start": "pnpm --parallel --recursive run start",
+        "build": "pnpm --recursive run build",
+        "lint": "pnpm --recursive run lint",
+        "format": "pnpm --recursive format",
+        "clean": "pnpm --recursive run clean"
+    }
+}
